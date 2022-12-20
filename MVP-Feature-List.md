@@ -24,6 +24,13 @@ Risinghood is an investment website for users to find, buy, and sell stocks, alo
 * Users can buy more of their current stocks or delete some of their stocks.
 * Users can sell all shares of a specific stock.
 
+## 4. User Profile
+
+* Users can create a profile.
+* Users can see their profile with their investment.
+* Users can edit their info in their profile.
+* Users can delete their accounts.
+
 ## 5. Search
 
 * Users can search for specific stocks and their info.
