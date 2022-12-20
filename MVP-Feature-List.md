@@ -10,12 +10,12 @@ Risinghood is an investment website for users to find, buy, and sell stocks, alo
 * Logged in users are directed to direct messages.
 * Logged out users are directed to log in splash page.
 
-## 3. Wishlists
+## 3. Watchlists
 
-* Users can create Wishlists
-* Users can see all their Wishlists
-* Users can update the name of Wishlists. Stocks can be added and removed from wishlists.
-* Users can delete a wishlist.
+* Users can create Watchlists
+* Users can see all their Watchlists
+* Users can update the name of Watchlists. Stocks can be added and removed from Watchlists.
+* Users can delete Watchlists.
 
 ## 4. Portfolio
 
