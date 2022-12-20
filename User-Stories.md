@@ -39,37 +39,35 @@ Welcome to the Robinhood-Clone wiki!
     * I can log out of my account and be redirected to a page displaying recent FauxTweets.
       * So that I can easily log out to keep my information secure.
 
-## FauxTweets
+## Stocks
 
-### Create FauxTweets
+### Create a Wishlist for Stocks
 
-* As a logged in user, I want to be able to post new FauxTweets.
-  * When I'm on the `/new-fauxtweet` page:
-    * I can write and submit a new FauxTweet.
-      * So that I can share my thoughts and memes with my friends.
+* As a logged-in user, I want to be able to create a wishlist of stocks.
+  * When I'm on the `/home` page:
+    * I can create a new wishlist by giving it a title.
+      * So that I can keep track of stocks of interest.
 
-### Viewing FauxTweets
+### Viewing Stocks in Wishlist
+* As a logged-in user, I want to be able to view my list and also be able to click the wishlist that redirects you to the '/lists/:list_id page where you can get more details of that wishlist.
+  * When I'm on the `/stocks/home` page:
+    * I can view the stocks by clicking on the Wishlists.
+      * So that I can see the graphs, prices, and names of the stocks I saved.
+* When I'm on the `/lists/:list_id` page:
+    * I can view the stocks in that specific wishlist and see all my lists on the side.
+      * So that I can see the graphs, prices, and names of the stocks I saved.
 
-* As a logged in _or_ logged out user, I want to be able to view a selection of the most recent FauxTweets.
-  * When I'm on the `/fauxtweets` page:
-    * I can view the ten most recently posted FauxTweets.
-      * So that I can read and interact with the thoughts and memes of my friends.
 
-* As a logged in _or_ logged out user, I want to be able to view a specific FauxTweet and its associated FauxComments and FauxLikes.
-  * When I'm on the `/fauxtweets/:id` page:
-    * I can view the content of the FauxTweet, as well as the associated FauxComments and FauxLikes.
-      * So that I can read and interact with the thoughts and memes of my friends, and add my own thoughts and memes in the FauxComments.
+* As a logged in user, I want to be able to click on the stocks in my wishlist to be then directed to the stock-specific page '/stocks/:stock_symbol' where I can easily get more information on that stock.
 
 ### Updating FauxTweets
 
-* As a logged in user, I want to be able to edit my FauxTweets by clicking an Edit button associated with the FauxTweet anywhere that FauxTweet appears.
-  * When I'm on the `/fauxtweets`, `/fauxtweets/:id`, or `/users/:id/fauxtweets` pages:
-    * I can click "Edit" to make permanent changes to FauxTweets I have posted.
-      * So that I can fix any errors I make in my FauxTweets.
+* As a logged in user, I want to be able to edit my Wishlists by clicking an Edit button associated with any wishlist to change the name.
+
 
 ### Deleting FauxTweets
 
-* As a logged in user, I want to be able to delete my FauxTweets by clicking a Delete button associated with the FauxTweet anywhere that FauxTweet appears.
-  * When I'm on the `/fauxtweets`, `/fauxtweets/:id`, or `/users/:id/fauxtweets` pages:
-    * I can click "Delete" to permanently delete a FauxTweet I have posted.
-      * So that when I realize I shouldn't have publicly said something, I can easily remove it.
+* As a logged in user, I want to be able to delete my wishlists and specific stocks in that wishlist by clicking a Delete button associated with them on the '/list/:list_id' page and also on the '/home' page.
+  * When I'm on the `/home` page:
+    * I can click "Delete" in the wishlist dropdown menu to permanently delete a Wishlist I have made.
+      * So that when I do not want a specific list anymore I can remove it.
