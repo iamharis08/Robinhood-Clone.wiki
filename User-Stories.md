@@ -71,35 +71,33 @@ Welcome to the Robinhood-Clone wiki!
   * When I'm on the `/home` page:
     * I can click "Delete" in the wishlist dropdown menu to permanently delete a Wishlist I have made.
       * So that when I do not want a specific list anymore I can remove it.
-## Wishlists
 
-### Create a Wishlist for Stocks
+## Portfolio
 
-* As a logged-in user, I want to be able to create a wishlist of stocks.
-  * When I'm on the `/home` page:
-    * I can create a new wishlist by giving it a title.
-      * So that I can keep track of stocks of interest.
+### Buy a Stock
 
-### Viewing Stocks in Wishlist
-* As a logged-in user, I want to be able to view my list and also be able to click the wishlist that redirects you to the '/lists/:list_id page where you can get more details of that wishlist.
-  * When I'm on the `/stocks/home` page:
-    * I can view the stocks by clicking on the Wishlists.
-      * So that I can see the graphs, prices, and names of the stocks I saved.
-* When I'm on the `/lists/:list_id` page:
-    * I can view the stocks in that specific wishlist and see all my lists on the side.
-      * So that I can see the graphs, prices, and names of the stocks I saved.
+* As a logged-in user, I want to be able to buy shares of stocks.
+  * When I'm on the `/stocks/:stock_symbol` page:
+    * I can buy shares of that stock in the order section of the page by specifying the number of shares and submitting the order.
+      * So that I can build my portfolio.
+
+### Viewing Portfolio
+* As a logged-in user, I want to be able to view my portfolio.
+  * When I'm on the `/profile` page:
+    * I can view my total investment, 
+* When I'm on the `/home` page:
+    * I can view my portfolio and its progression
+      * So that I can see the graph, the price of my total investments.
 
 
-* As a logged in user, I want to be able to click on the stocks in my wishlist to be then directed to the stock-specific page '/stocks/:stock_symbol' where I can easily get more information on that stock.
+### Updating stocks
 
-### Updating FauxTweets
-
-* As a logged in user, I want to be able to edit my Wishlists by clicking an Edit button associated with any wishlist to change the name.
+* As a logged in user, I want to be able to add more stocks and sell some stocks from a specific investment.
+    * When I am on the 'stock/:stock_symbol' I can add more stocks and sell some of the stocks I have already.
 
 
 ### Deleting FauxTweets
 
-* As a logged in user, I want to be able to delete my wishlists and specific stocks in that wishlist by clicking a Delete button associated with them on the '/list/:list_id' page and also on the '/home' page.
-  * When I'm on the `/home` page:
-    * I can click "Delete" in the wishlist dropdown menu to permanently delete a Wishlist I have made.
-      * So that when I do not want a specific list anymore I can remove it.
+* As a logged in user, I want to be able to sell all my stocks. 
+  * When I'm on the `/stocks/stock_symbol` page:
+    * I can sell all my stocks in the order section.
