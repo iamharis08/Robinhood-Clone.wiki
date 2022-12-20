@@ -82,5 +82,11 @@ Welcome to the Robinhood-Clone wiki!
 ### Updating stocks
 
 * As a logged in user, I want to be able to add more stocks and sell some stocks from a specific investment.
-    * When I am on the `/stocks/stock_symbol` I can add more stocks and sell some of the stocks I have already.
+    * When I am on the `/stocks/:stock_symbol` I can add more stocks and sell some of the stocks I have already.
+
+##Deleting Stocks
+
+* As a logged in user, I want to be able to sell all my shares from a specific stock
+    * When I am on the `/stock/:stoc_symbol`, I can sell all my shares in the order section.
+
 
