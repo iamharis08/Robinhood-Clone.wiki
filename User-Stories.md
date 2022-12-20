@@ -60,17 +60,6 @@ Welcome to the Robinhood-Clone wiki!
 
 * As a logged in user, I want to be able to click on the stocks in my watchlist to be then directed to the stock-specific page `/stocks/stock_symbol` where I can easily get more information on that stock.
 
-### Updating FauxTweets
-
-* As a logged in user, I want to be able to edit my watchlists by clicking an Edit button associated with any watchlist to change the name.
-
-
-### Deleting FauxTweets
-
-* As a logged in user, I want to be able to delete my watchlists and specific stocks in that wiatchlist by clicking a Delete button associated with them on the `/list/:list_id` page and also on the `/home` page.
-  * When I'm on the `/home` page:
-    * I can click "Delete" in the wishlist dropdown menu to permanently delete a watchlist I have made.
-      * So that when I do not want a specific list anymore I can remove it.
 
 ## Portfolio
 
@@ -95,9 +84,3 @@ Welcome to the Robinhood-Clone wiki!
 * As a logged in user, I want to be able to add more stocks and sell some stocks from a specific investment.
     * When I am on the `/stocks/stock_symbol` I can add more stocks and sell some of the stocks I have already.
 
-
-### Deleting FauxTweets
-
-* As a logged in user, I want to be able to sell all my stocks. 
-  * When I'm on the `/stocks/stock_symbol` page:
-    * I can sell all my stocks in the order section.
