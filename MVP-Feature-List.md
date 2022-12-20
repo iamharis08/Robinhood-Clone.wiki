@@ -39,6 +39,6 @@ Risinghood is an investment website for users to find, buy, and sell stocks, alo
 
 * Users can read news on specific stocks and get redirected to the news article
 
-## 6. Notifications
+## 7. Notifications
 
 * Users can get notifications of stocks that are increasing in value rapidly in their watchlist.
