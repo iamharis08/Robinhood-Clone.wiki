@@ -10,12 +10,6 @@ Risinghood is an investment website for users to find, buy, and sell stocks, alo
 * Logged in users are directed to direct messages.
 * Logged out users are directed to log in splash page.
 
-## 2. Live Chat (messages)
-
-* Users can send messages in live chat.
-* Users can see messages sent by other users in live chat
-* Users can login as two demo users to test live chat functionality
-
 ## 3. Wishlists
 
 * Users can create Wishlists
